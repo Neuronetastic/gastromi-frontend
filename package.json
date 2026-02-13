@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Heygen Avatar",
   "scripts": {
-    "dev": "webpack serve --hot --mode development",
+    "dev": "set NODE_ENV=development && webpack serve --hot --mode development",
     "start": "node server",
     "lint": "eslint ./src",
     "format": "prettier -w .",
-    "local-build": "webpack --mode production"
+    "local-build": "set NODE_ENV=production && webpack --mode production"
   },
   "engines": {
     "node": ">=20"
@@ -15,6 +15,8 @@
   "author": "stasks",
   "license": "free to use",
   "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.35.0",
+    "@elevenlabs/react": "^0.14.0",
     "babel-polyfill": "^6.26.0",
     "livekit-client": "^2.17.1",
     "prop-types": "^15.7.2",
