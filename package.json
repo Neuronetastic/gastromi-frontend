@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Heygen Avatar",
   "scripts": {
-    "dev": "set NODE_ENV=development && webpack serve --hot --mode development",
+    "dev": "webpack serve --hot --mode development",
     "start": "node server",
     "lint": "eslint ./src",
     "format": "prettier -w .",
-    "local-build": "set NODE_ENV=production && webpack --mode production"
+    "local-build": "webpack --mode production"
   },
   "engines": {
     "node": ">=20"
